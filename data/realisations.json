@@ -1,0 +1,662 @@
+[
+  {
+    "num": "01",
+    "cat": "cat-infra",
+    "icon": "🛣️",
+    "label": "Infrastructure",
+    "titre": "Tunnel du Rond-Point de la Mairie",
+    "desc": "Ouvrage en tunnel 2×3 voies, 200 m de long, inauguré en janvier 2024. Coût total : 83 milliards FCFA. Symbole de la nouvelle fluidité d'Abobo, il désenclave le cœur de la commune.",
+    "annee": "2021–2024",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "02",
+    "cat": "cat-infra",
+    "icon": "🔄",
+    "label": "Infrastructure",
+    "titre": "Échangeur de Macaci",
+    "desc": "Échangeur 2×2 voies, 245 m de long, ouvert le 23 octobre 2023. Investissement : 19 milliards FCFA. Dessert l'un des axes les plus fréquentés d'Abobo.",
+    "annee": "2022–2023",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "03",
+    "cat": "cat-infra",
+    "icon": "🔄",
+    "label": "Infrastructure",
+    "titre": "Échangeur de N'Dotré",
+    "desc": "Ouvrage de 250 m, 2×2 voies, ouvert le 10 janvier 2024. Plus de 60 000 véhicules passent chaque jour. Il relie les quartiers nord d'Abobo à l'autoroute.",
+    "annee": "2020–2024",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "04",
+    "cat": "cat-infra",
+    "icon": "🏗️",
+    "label": "Infrastructure",
+    "titre": "Place Urbaine du Forum",
+    "desc": "Espace piétonnier de 14 640 m² au cœur de la commune, avec gradins, jardins et 4 portes monumentales. Lieu de vie et de rassemblement pour tous les habitants.",
+    "annee": "2024",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "05",
+    "cat": "cat-infra",
+    "icon": "💧",
+    "label": "Infrastructure",
+    "titre": "Châteaux d'eau de 5 000 m³",
+    "desc": "Plusieurs châteaux d'eau mis en service pour renforcer l'accès à l'eau potable dans les quartiers les plus éloignés d'Abobo.",
+    "annee": "2023–2025",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "06",
+    "cat": "cat-infra",
+    "icon": "🚿",
+    "label": "Infrastructure",
+    "titre": "Micro-tunnelier de drainage",
+    "desc": "Première en Côte d'Ivoire : canalisation souterraine par micro-tunnelier pour éliminer les inondations récurrentes. Présenté par le président Ouattara en octobre 2021.",
+    "annee": "2021",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "07",
+    "cat": "cat-infra",
+    "icon": "🛤️",
+    "label": "Infrastructure",
+    "titre": "Bitumage de 15 km de voies",
+    "desc": "Réhabilitation et bitumage de 15 km de rues environnant le projet du tunnel de la mairie. Fin des pistes poussiéreuses pour des milliers de familles.",
+    "annee": "2021–2024",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "08",
+    "cat": "cat-infra",
+    "icon": "🔌",
+    "label": "Infrastructure",
+    "titre": "Renforcement du réseau électrique",
+    "desc": "Extension et sécurisation du réseau électrique dans les quartiers périphériques d'Abobo. Moins de coupures, plus de foyers éclairés.",
+    "annee": "2022–2025",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "09",
+    "cat": "cat-infra",
+    "icon": "🚒",
+    "label": "Infrastructure",
+    "titre": "Nouvelle Caserne des Sapeurs-Pompiers",
+    "desc": "Construction d'une caserne moderne pour améliorer la rapidité d'intervention et la sécurité des 1,5 million d'habitants d'Abobo.",
+    "annee": "2023",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "10",
+    "cat": "cat-infra",
+    "icon": "🌉",
+    "label": "Infrastructure",
+    "titre": "Ponts piétons sécurisés",
+    "desc": "Construction de passerelles piétonnes sécurisées sur plusieurs axes dangereux de la commune, notamment sur l'axe N'Dotré–Azaguié.",
+    "annee": "2023–2024",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "11",
+    "cat": "cat-infra",
+    "icon": "🚦",
+    "label": "Infrastructure",
+    "titre": "Signalisation et régulation du trafic",
+    "desc": "Installation de feux tricolores et amélioration de la signalisation sur les axes les plus accidentogènes de la commune.",
+    "annee": "2022–2025",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "12",
+    "cat": "cat-infra",
+    "icon": "🌳",
+    "label": "Infrastructure",
+    "titre": "Espaces verts et aménagements urbains",
+    "desc": "Plantation d'arbres, aménagements paysagers et réhabilitation d'espaces publics pour embellir et verdir Abobo.",
+    "annee": "2022–2025",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "13",
+    "cat": "cat-infra",
+    "icon": "💡",
+    "label": "Infrastructure",
+    "titre": "Éclairage public renforcé",
+    "desc": "Installation et réhabilitation de l'éclairage public sur les axes principaux. Abobo s'illumine pour plus de sécurité la nuit.",
+    "annee": "2022–2025",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "14",
+    "cat": "cat-infra",
+    "icon": "🏘️",
+    "label": "Infrastructure",
+    "titre": "Réhabilitation de quartiers",
+    "desc": "Rénovation des quartiers les plus dégradés d'Abobo : assainissement, voirie, aménagement. Un cadre de vie digne pour chaque habitant.",
+    "annee": "2022–2025",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "15",
+    "cat": "cat-infra",
+    "icon": "🛣️",
+    "label": "Infrastructure",
+    "titre": "Rocade Y4 — Passage à Abobo",
+    "desc": "La ceinture d'Abidjan traverse Abobo, désenclavant les quartiers nord et améliorant les échanges avec les communes voisines.",
+    "annee": "En cours",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "16",
+    "cat": "cat-infra",
+    "icon": "🚇",
+    "label": "Infrastructure",
+    "titre": "Métro d'Abidjan — Passage à Abobo",
+    "desc": "Intégration d'Abobo dans le tracé du train urbain d'Abidjan. Les travaux sont en cours dans la commune pour connecter Abobo au réseau.",
+    "annee": "En cours",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "17",
+    "cat": "cat-infra",
+    "icon": "🏗️",
+    "label": "Infrastructure",
+    "titre": "Échangeur de la Gendarmerie",
+    "desc": "Travaux lancés courant 2025 pour fluidifier l'accès au futur CHU et à la zone nord d'Abobo. Un chantier stratégique pour toute la commune.",
+    "annee": "2025–En cours",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "18",
+    "cat": "cat-infra",
+    "icon": "🛤️",
+    "label": "Infrastructure",
+    "titre": "Voies d'accès au CHU d'Abobo",
+    "desc": "Construction des voies structurantes autour du futur Centre Hospitalier Universitaire, pour garantir un accès rapide aux soins.",
+    "annee": "2025–En cours",
+    "repere": "infrastructure"
+  },
+  {
+    "num": "19",
+    "cat": "cat-edu",
+    "icon": "🎒",
+    "label": "Éducation",
+    "titre": "60 000 Kits Scolaires (Rentrée 2025)",
+    "desc": "Distribution de 60 000 kits scolaires + 1 500 bourses pour un montant de 300 millions FCFA. Cérémonie à la mairie annexe de Sagbé le 4 octobre 2025.",
+    "annee": "Oct. 2025",
+    "repere": "education"
+  },
+  {
+    "num": "20",
+    "cat": "cat-edu",
+    "icon": "🎒",
+    "label": "Éducation",
+    "titre": "50 000 Kits Scolaires (Rentrée 2024)",
+    "desc": "50 000 kits scolaires d'une valeur de 250 millions FCFA pour la rentrée 2024–2025. Aucun enfant d'Abobo ne démarre l'année sans fournitures.",
+    "annee": "2024",
+    "repere": "education"
+  },
+  {
+    "num": "21",
+    "cat": "cat-edu",
+    "icon": "🏫",
+    "label": "Éducation",
+    "titre": "Lycée d'Excellence Dominique Ouattara",
+    "desc": "En construction sur 4 hectares. Taux d'avancement : 43 % en septembre 2025. Livraison prévue : juillet 2026. Capacité : 2 800 élèves.",
+    "annee": "En cours – 2026",
+    "repere": "education"
+  },
+  {
+    "num": "22",
+    "cat": "cat-edu",
+    "icon": "🏫",
+    "label": "Éducation",
+    "titre": "Lycée de Jeunes Filles avec Internat",
+    "desc": "Construction d'un lycée dédié aux jeunes filles avec internat à Akéikoi. Pour favoriser l'égalité des chances et la scolarisation féminine.",
+    "annee": "En cours",
+    "repere": "education"
+  },
+  {
+    "num": "23",
+    "cat": "cat-edu",
+    "icon": "🏭",
+    "label": "Éducation",
+    "titre": "Lycée Professionnel d'Abobo",
+    "desc": "Le plus grand lycée professionnel de Côte d'Ivoire en projet à Abobo, pour former les jeunes aux métiers techniques et d'avenir.",
+    "annee": "En cours",
+    "repere": "education"
+  },
+  {
+    "num": "24",
+    "cat": "cat-edu",
+    "icon": "🎓",
+    "label": "Éducation",
+    "titre": "1 500 Bourses Scolaires",
+    "desc": "1 500 prises en charge d'élèves d'Abobo pour un investissement de 60 millions FCFA. Des familles soulagées, des enfants qui continuent leurs études.",
+    "annee": "2024",
+    "repere": "education"
+  },
+  {
+    "num": "25",
+    "cat": "cat-edu",
+    "icon": "🏆",
+    "label": "Éducation",
+    "titre": "Journée de l'Excellence Scolaire",
+    "desc": "Cérémonie annuelle pour honorer les meilleurs élèves d'Abobo : kits complets, enveloppes financières et ordinateurs pour les premiers de chaque classe.",
+    "annee": "Annuel",
+    "repere": "education"
+  },
+  {
+    "num": "26",
+    "cat": "cat-edu",
+    "icon": "📚",
+    "label": "Éducation",
+    "titre": "300M FCFA d'aides aux familles scolarisées",
+    "desc": "Plus de 300 millions FCFA d'aides, bourses et soutiens divers au bénéfice des enfants et parents d'élèves d'Abobo depuis 2021.",
+    "annee": "2021–2025",
+    "repere": "education"
+  },
+  {
+    "num": "27",
+    "cat": "cat-edu",
+    "icon": "🖥️",
+    "label": "Éducation",
+    "titre": "Équipements informatiques pour écoles",
+    "desc": "Distribution d'ordinateurs et équipements numériques aux établissements scolaires pour préparer les élèves au monde digital.",
+    "annee": "2022–2025",
+    "repere": "education"
+  },
+  {
+    "num": "28",
+    "cat": "cat-edu",
+    "icon": "📖",
+    "label": "Éducation",
+    "titre": "Médiathèque Communale",
+    "desc": "Un espace numérique et culturel pour la jeunesse : bibliothèque, salle informatique, espace d'expression artistique. Planifié dans le cadre du programme d'excellence.",
+    "annee": "Planifié",
+    "repere": "education"
+  },
+  {
+    "num": "29",
+    "cat": "cat-sante",
+    "icon": "🏥",
+    "label": "Santé",
+    "titre": "CHU d'Abobo — Le plus grand de Côte d'Ivoire",
+    "desc": "Chantier sur 19 hectares. Taux d'avancement : 17 % en septembre 2025. Livraison prévue : décembre 2026. Sera le plus grand CHU de Côte d'Ivoire.",
+    "annee": "En cours – 2026",
+    "repere": "social"
+  },
+  {
+    "num": "30",
+    "cat": "cat-sante",
+    "icon": "💉",
+    "label": "Santé",
+    "titre": "Vaccin antipaludique pour les enfants",
+    "desc": "Introduction du vaccin antipaludique dans le programme national de vaccination pour les enfants d'Abobo. Une avancée majeure pour la santé infantile.",
+    "annee": "2024–2025",
+    "repere": "social"
+  },
+  {
+    "num": "31",
+    "cat": "cat-sante",
+    "icon": "🏥",
+    "label": "Santé",
+    "titre": "Centres de santé de proximité",
+    "desc": "Investissements constants dans les centres de santé communautaires pour rapprocher les soins des habitants des quartiers les plus reculés.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "32",
+    "cat": "cat-sante",
+    "icon": "💊",
+    "label": "Santé",
+    "titre": "Distribution de kits médicaux",
+    "desc": "Kits alimentaires et médicaux distribués aux ménages vulnérables lors des périodes de fêtes. La santé n'est pas un luxe à Abobo.",
+    "annee": "Annuel",
+    "repere": "social"
+  },
+  {
+    "num": "33",
+    "cat": "cat-sante",
+    "icon": "🏥",
+    "label": "Santé",
+    "titre": "Maternités et soins périnataux",
+    "desc": "Investissements ciblés dans les structures de santé maternelle et infantile pour réduire la mortalité maternelle et néonatale.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "34",
+    "cat": "cat-social",
+    "icon": "🎁",
+    "label": "Social",
+    "titre": "Noël de 9 000 enfants d'Abobo",
+    "desc": "Décembre 2024 : 9 000 enfants fêtés sur l'esplanade de la mairie avec des cadeaux offerts par la commune. Une célébration de la solidarité et de l'amour.",
+    "annee": "Déc. 2024",
+    "repere": "social"
+  },
+  {
+    "num": "35",
+    "cat": "cat-social",
+    "icon": "👩‍💼",
+    "label": "Social",
+    "titre": "Fonds Femmes & Jeunes Entrepreneurs",
+    "desc": "Fonds de soutien à l'autonomisation économique, lancé en 2024. Soutenu par le FAFCI de la Première Dame Dominique Ouattara. Des centaines de projets financés.",
+    "annee": "2024–En cours",
+    "repere": "social"
+  },
+  {
+    "num": "36",
+    "cat": "cat-social",
+    "icon": "🍱",
+    "label": "Social",
+    "titre": "5 000 Kits alimentaires aux ménages vulnérables",
+    "desc": "Plus de 5 000 kits alimentaires distribués aux familles les plus précaires lors des grandes fêtes. Personne ne reste seul à Abobo.",
+    "annee": "2024",
+    "repere": "social"
+  },
+  {
+    "num": "37",
+    "cat": "cat-social",
+    "icon": "♻️",
+    "label": "Social",
+    "titre": "Opération Grand Ménage 2025",
+    "desc": "Campagne de salubrité lancée le 8 février 2025, avec les CLASH et le ministère de l'Hydraulique. Des centaines de tonnes de déchets ramassés.",
+    "annee": "Fév. 2025",
+    "repere": "social"
+  },
+  {
+    "num": "38",
+    "cat": "cat-social",
+    "icon": "🧹",
+    "label": "Social",
+    "titre": "Journées Ville Propre",
+    "desc": "Opérations régulières de nettoyage collectif mobilisant habitants, associations et services communaux. Abobo : une commune qui se respecte.",
+    "annee": "2022–2025",
+    "repere": "social"
+  },
+  {
+    "num": "39",
+    "cat": "cat-social",
+    "icon": "🤝",
+    "label": "Social",
+    "titre": "Campagnes de sensibilisation civique",
+    "desc": "Éducation citoyenne dans les écoles et quartiers. 2025 déclarée \"Année du Civisme\" à Abobo. Les habitants prennent soin de leur commune.",
+    "annee": "2025",
+    "repere": "social"
+  },
+  {
+    "num": "40",
+    "cat": "cat-social",
+    "icon": "🎤",
+    "label": "Social",
+    "titre": "Concerto de l'Indépendance",
+    "desc": "Célébration annuelle du 7 août sur la place de la mairie, avec plus de 50 artistes locaux et nationaux. La culture au cœur de la vie d'Abobo.",
+    "annee": "Annuel",
+    "repere": "social"
+  },
+  {
+    "num": "41",
+    "cat": "cat-social",
+    "icon": "🌐",
+    "label": "Social",
+    "titre": "Consultations citoyennes",
+    "desc": "Organisation régulière de forums citoyens pour recueillir les besoins des habitants. À Abobo, chaque voix compte et chaque suggestion est écoutée.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "42",
+    "cat": "cat-social",
+    "icon": "🤲",
+    "label": "Social",
+    "titre": "Soutien aux associations communautaires",
+    "desc": "Accompagnement des associations de femmes, de jeunes et de leaders communautaires. La cohésion sociale, moteur du développement d'Abobo.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "43",
+    "cat": "cat-social",
+    "icon": "👴",
+    "label": "Social",
+    "titre": "Soutien aux personnes âgées",
+    "desc": "Aide matérielle, alimentaire et médicale aux anciens et personnes âgées de la commune. Abobo n'oublie jamais ceux qui ont bâti la commune.",
+    "annee": "2022–2025",
+    "repere": "social"
+  },
+  {
+    "num": "44",
+    "cat": "cat-social",
+    "icon": "🎨",
+    "label": "Culture",
+    "titre": "Soutien à la culture et aux artistes",
+    "desc": "Événements culturels réguliers, soutien aux artistes locaux, espaces d'expression artistique. Abobo : un foyer culturel vivant et rayonnant.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "45",
+    "cat": "cat-social",
+    "icon": "🏅",
+    "label": "Social",
+    "titre": "Programme jeunesse sportive",
+    "desc": "Soutien aux clubs sportifs, organisation de tournois inter-quartiers, accompagnement des jeunes talents sportifs d'Abobo.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "46",
+    "cat": "cat-justice",
+    "icon": "⚖️",
+    "label": "Justice",
+    "titre": "Tribunal de Première Instance d'Abobo",
+    "desc": "Inauguré en juin 2025. Premier tribunal de proximité dans la commune. 6 salles d'audience, 52 bureaux. La justice enfin accessible à chaque citoyen.",
+    "annee": "Juin 2025",
+    "repere": "justice"
+  },
+  {
+    "num": "47",
+    "cat": "cat-justice",
+    "icon": "🏛️",
+    "label": "Gouvernance",
+    "titre": "Palais de Justice d'Abobo",
+    "desc": "Plus grand Palais de justice de Côte d'Ivoire, réalisé avec le soutien du président Alassane Ouattara. Un État de droit pour tous les habitants.",
+    "annee": "2025",
+    "repere": "justice"
+  },
+  {
+    "num": "48",
+    "cat": "cat-justice",
+    "icon": "💻",
+    "label": "Gouvernance",
+    "titre": "Digitalisation des recettes municipales",
+    "desc": "Convention avec Djogana pour le recouvrement numérique des taxes et recettes de la commune. Transparence et efficacité au service des habitants.",
+    "annee": "Oct. 2021",
+    "repere": "justice"
+  },
+  {
+    "num": "49",
+    "cat": "cat-justice",
+    "icon": "📊",
+    "label": "Gouvernance",
+    "titre": "Budget en progression constante",
+    "desc": "Excédent budgétaire de plusieurs milliards FCFA. Meilleures performances des services communaux. L'argent public bien géré pour les habitants.",
+    "annee": "2022–2025",
+    "repere": "justice"
+  },
+  {
+    "num": "50",
+    "cat": "cat-justice",
+    "icon": "🛡️",
+    "label": "Sécurité",
+    "titre": "\"Année de la Sécurité Routière\" 2025",
+    "desc": "2025 décrétée \"Année de la Sécurité Routière\" à Abobo. La commune devient la 3e commune d'Abidjan en réduction des accidents de la route.",
+    "annee": "2025",
+    "repere": "justice"
+  },
+  {
+    "num": "51",
+    "cat": "cat-justice",
+    "icon": "👮",
+    "label": "Sécurité",
+    "titre": "Collaboration sécurité renforcée",
+    "desc": "Coordination renforcée avec la police et la gendarmerie pour garantir la sécurité des 1,5 million d'habitants d'Abobo. Plus de présence, moins d'insécurité.",
+    "annee": "2021–2025",
+    "repere": "justice"
+  },
+  {
+    "num": "52",
+    "cat": "cat-justice",
+    "icon": "🗳️",
+    "label": "Démocratie",
+    "titre": "Réélection avec 98,5 % des suffrages",
+    "desc": "Kandia Camara réélue Maire d'Abobo le 6 octobre 2023 avec 98,5 % des voix. Un plébiscite sans précédent, reflet de la confiance des habitants.",
+    "annee": "Oct. 2023",
+    "repere": "justice"
+  },
+  {
+    "num": "53",
+    "cat": "cat-justice",
+    "icon": "🏛️",
+    "label": "Leadership",
+    "titre": "Présidente du Sénat de Côte d'Ivoire",
+    "desc": "Élue Présidente du Sénat le 12 octobre 2023, Kandia Camara devient la deuxième personnalité de l'État et porte Abobo au sommet de la République.",
+    "annee": "Oct. 2023",
+    "repere": "justice"
+  },
+  {
+    "num": "54",
+    "cat": "cat-eco",
+    "icon": "🏪",
+    "label": "Économie",
+    "titre": "Grand Marché Moderne d'Abobo",
+    "desc": "Construction d'un grand marché moderne pour dynamiser le commerce local, offrir des conditions dignes aux commerçants et structurer l'économie informelle.",
+    "annee": "En cours",
+    "repere": "social"
+  },
+  {
+    "num": "55",
+    "cat": "cat-eco",
+    "icon": "🛒",
+    "label": "Économie",
+    "titre": "Supermarché Cosmos d'Abobo",
+    "desc": "Implantation d'un supermarché moderne pour moderniser l'offre commerciale de la commune et créer des emplois pour les jeunes d'Abobo.",
+    "annee": "En cours",
+    "repere": "social"
+  },
+  {
+    "num": "56",
+    "cat": "cat-eco",
+    "icon": "🏊",
+    "label": "Économie",
+    "titre": "Piscine Olympique d'Abobo",
+    "desc": "Projet de construction d'une piscine aux normes olympiques pour développer la natation et le sport de haut niveau à Abobo.",
+    "annee": "Planifié",
+    "repere": "social"
+  },
+  {
+    "num": "57",
+    "cat": "cat-eco",
+    "icon": "📱",
+    "label": "Économie",
+    "titre": "Appui aux jeunes entrepreneurs numériques",
+    "desc": "Formation, accompagnement et financement des jeunes porteurs de projets dans le numérique. L'économie digitale se développe à Abobo.",
+    "annee": "2024–En cours",
+    "repere": "social"
+  },
+  {
+    "num": "58",
+    "cat": "cat-eco",
+    "icon": "🌾",
+    "label": "Économie",
+    "titre": "Amélioration des circuits agro-alimentaires",
+    "desc": "Réhabilitation des voies pour faciliter l'acheminement des produits agricoles vers les marchés d'Abobo. La cherté de la vie recule.",
+    "annee": "2024",
+    "repere": "social"
+  },
+  {
+    "num": "59",
+    "cat": "cat-eco",
+    "icon": "🤝",
+    "label": "Économie",
+    "titre": "Attractivité et investissements privés",
+    "desc": "Positionnement d'Abobo comme pôle d'investissement attractif grâce aux réformes administratives et aux nouvelles infrastructures.",
+    "annee": "2022–2025",
+    "repere": "social"
+  },
+  {
+    "num": "60",
+    "cat": "cat-edu",
+    "icon": "🎓",
+    "label": "Éducation",
+    "titre": "Soutien aux élèves en difficulté scolaire",
+    "desc": "Programme d'accompagnement scolaire renforcé pour les élèves défavorisés. À Abobo, aucun enfant n'est laissé derrière.",
+    "annee": "2022–2025",
+    "repere": "education"
+  },
+  {
+    "num": "61",
+    "cat": "cat-sante",
+    "icon": "🌿",
+    "label": "Santé",
+    "titre": "Campagnes de santé communautaire",
+    "desc": "Vaccinations, dépistages VIH, paludisme et sensibilisation sanitaire dans tous les quartiers d'Abobo. La santé pour tous.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "62",
+    "cat": "cat-social",
+    "icon": "🤲",
+    "label": "Social",
+    "titre": "Partenariat avec les guides religieux",
+    "desc": "Collaboration avec les imams, pasteurs et chefs coutumiers pour la paix sociale et la cohésion communautaire à Abobo.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "63",
+    "cat": "cat-edu",
+    "icon": "📱",
+    "label": "Éducation",
+    "titre": "Enseignement à distance (COVID-19)",
+    "desc": "Mise en place rapide de l'apprentissage à distance pour les enfants d'Abobo lors de la pandémie. L'éducation ne s'arrête jamais.",
+    "annee": "2020–2021",
+    "repere": "education"
+  },
+  {
+    "num": "64",
+    "cat": "cat-social",
+    "icon": "🏅",
+    "label": "Sport",
+    "titre": "Tournois inter-quartiers d'Abobo",
+    "desc": "Organisation de compétitions sportives inter-quartiers pour la jeunesse. Le sport comme levier de paix, de cohésion et de découverte des talents.",
+    "annee": "2021–2025",
+    "repere": "social"
+  },
+  {
+    "num": "65",
+    "cat": "cat-eco",
+    "icon": "🏭",
+    "label": "Économie",
+    "titre": "Zones d'activités économiques",
+    "desc": "Développement de zones d'activités accessibles pour attirer les investisseurs locaux et étrangers. Abobo devient un pôle économique d'Abidjan.",
+    "annee": "En cours",
+    "repere": "social"
+  },
+  {
+    "num": "66",
+    "cat": "cat-social",
+    "icon": "🌟",
+    "label": "Héritage",
+    "titre": "\"Abobo Bouge\" — 66 Réalisations Officielles",
+    "desc": "En novembre 2025, l'AIP confirme les 66 grands travaux réalisés à Abobo sous Kandia Camara. Une transformation sans précédent pour la commune la plus peuplée d'Abidjan.",
+    "annee": "AIP · Nov. 2025",
+    "repere": "social"
+  }
+]
